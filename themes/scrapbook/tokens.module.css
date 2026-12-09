@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),cursive;--body:var(--f-body),cursive;--hw:400;--ht:0em;--r:2px;--rb:2px;--rvn:rv-drop;--rvd:.7s;--chn:ch-soft}
+/* Kraft */
+.theme[data-palette="0"]{--bg:#d9c3a0;--fg:#2a211a;--muted:#5f4f40;--accent:#c0392b;--accent2:#2b6f6a;--line:color-mix(in srgb,#2a211a 18%,transparent);--card:#fffdf6;--solid:#fffdf6;--on:#ffffff;--ibg:#2a211a;--ifg:#d9c3a0;color-scheme:light}
+/* Cork */
+.theme[data-palette="1"]{--bg:#c89f6d;--fg:#241a10;--muted:#4a3927;--accent:#1f5fa8;--accent2:#c0392b;--line:color-mix(in srgb,#241a10 18%,transparent);--card:#fffdf6;--solid:#fffdf6;--on:#ffffff;--ibg:#241a10;--ifg:#c89f6d;color-scheme:light}
+/* Pastel */
+.theme[data-palette="2"]{--bg:#f3e9f0;--fg:#2a2130;--muted:#6f6278;--accent:#d6457a;--accent2:#3a8f7b;--line:color-mix(in srgb,#2a2130 18%,transparent);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#2a2130;--ifg:#f3e9f0;color-scheme:light}

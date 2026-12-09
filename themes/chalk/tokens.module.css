@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),cursive;--body:var(--f-body),cursive;--hw:700;--ht:0em;--r:0px;--rb:0px;--rvn:rv-soft;--rvd:1s;--chn:ch-soft}
+/* Green board */
+.theme[data-palette="0"]{--bg:#23402f;--fg:#f3f1e7;--muted:#b9c7b8;--accent:#ffe27a;--accent2:#ff9e9e;--line:color-mix(in srgb,#f3f1e7 18%,transparent);--card:#1c3526;--solid:#1c3526;--on:#23402f;--ibg:#f3f1e7;--ifg:#23402f;color-scheme:dark}
+/* Blackboard */
+.theme[data-palette="1"]{--bg:#1a1a1a;--fg:#f3f1e7;--muted:#b0aea6;--accent:#8fd3ff;--accent2:#ffe27a;--line:color-mix(in srgb,#f3f1e7 18%,transparent);--card:#141414;--solid:#141414;--on:#1a1a1a;--ibg:#f3f1e7;--ifg:#1a1a1a;color-scheme:dark}
+/* Blue board */
+.theme[data-palette="2"]{--bg:#1f3350;--fg:#f1f4f8;--muted:#b3bfd0;--accent:#ffd27a;--accent2:#ff9ecb;--line:color-mix(in srgb,#f1f4f8 18%,transparent);--card:#182840;--solid:#182840;--on:#1f3350;--ibg:#f1f4f8;--ifg:#1f3350;color-scheme:dark}

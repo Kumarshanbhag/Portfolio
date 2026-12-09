@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),sans-serif;--body:var(--f-display),sans-serif;--hw:300;--ht:-.04em;--r:28px;--rb:999px;--rvn:rv-float;--rvd:1.7s;--chn:ch-soft;--chd:1.8s;--chs:120ms}
+/* Pacific */
+.theme[data-palette="0"]{--bg:#06283d;--fg:#e6f6fb;--muted:#93b6c6;--accent:#5ee6d0;--accent2:#ffd27a;--line:rgba(230,246,251,.18);--card:rgba(255,255,255,.06);--solid:#0a3148;--on:#04231f;--ibg:#e6f6fb;--ifg:#06283d;color-scheme:dark}
+/* Abyss */
+.theme[data-palette="1"]{--bg:#030a14;--fg:#dbe8ff;--muted:#8494b3;--accent:#7aa8ff;--accent2:#ff7ab8;--line:rgba(219,232,255,.16);--card:rgba(255,255,255,.05);--solid:#0a1424;--on:#04102a;--ibg:#dbe8ff;--ifg:#030a14;color-scheme:dark}
+/* Reef */
+.theme[data-palette="2"]{--bg:#062a2a;--fg:#e9fbf4;--muted:#8fb8ad;--accent:#ff8a5b;--accent2:#5ee6d0;--line:rgba(233,251,244,.18);--card:rgba(255,255,255,.06);--solid:#0b3535;--on:#2a0d03;--ibg:#e9fbf4;--ifg:#062a2a;color-scheme:dark}

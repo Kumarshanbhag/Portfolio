@@ -1,0 +1,30 @@
+{
+  "enabledThemes": [
+    "studio",
+    "console",
+    "blueprint",
+    "bento",
+    "nature",
+    "scifi",
+    "fantasy",
+    "ocean",
+    "gallery",
+    "arcade",
+    "news",
+    "cyber",
+    "comic",
+    "vinyl",
+    "space",
+    "origami",
+    "zen",
+    "metro",
+    "desktop",
+    "departure",
+    "scrapbook",
+    "synth",
+    "chalk",
+    "cards"
+  ],
+  "fixedTheme": null,
+  "ordersEnabled": false
+}

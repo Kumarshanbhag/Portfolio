@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),ui-monospace,monospace;--body:var(--f-display),ui-monospace,monospace;--mono:var(--f-display),ui-monospace,monospace;--hw:700;--ht:-.03em;--r:6px;--rb:6px;--rvn:rv-side;--rvd:.7s;--max:1180px}
+/* Amber */
+.theme[data-palette="0"]{--bg:#100e0a;--fg:#f1e6cf;--muted:#a8977a;--accent:#ffb000;--accent2:#ff6b35;--line:#3a3226;--card:#17140f;--solid:#1a1610;--on:#100e0a;--ibg:#f1e6cf;--ifg:#100e0a;color-scheme:dark}
+/* Phosphor */
+.theme[data-palette="1"]{--bg:#07100a;--fg:#d6f5dc;--muted:#7fa88a;--accent:#39ff88;--accent2:#b6ff3b;--line:#1d3324;--card:#0b160e;--solid:#0d1a11;--on:#04140a;--ibg:#d6f5dc;--ifg:#07100a;color-scheme:dark}
+/* Ice */
+.theme[data-palette="2"]{--bg:#0a0f14;--fg:#dbeafe;--muted:#8aa0b8;--accent:#5ad1ff;--accent2:#b78cff;--line:#1f2c3a;--card:#0e151c;--solid:#101922;--on:#04121c;--ibg:#dbeafe;--ifg:#0a0f14;color-scheme:dark}

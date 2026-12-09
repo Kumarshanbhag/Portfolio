@@ -1,0 +1,33 @@
+{
+  "name": "Kumar Shanbhag",
+  "headline": "Frontend engineer building high-traffic InsurTech web apps with React, TypeScript and Next.js, focused on performance, security and micro-frontends.",
+  "availability": "",
+  "roles": [
+    "high-traffic React apps",
+    "micro-frontend platforms",
+    "KYC and payment journeys",
+    "reusable component libraries",
+    "fast-loading pages"
+  ],
+  "stats": [
+    {
+      "value": "6+",
+      "label": "years building InsurTech products"
+    },
+    {
+      "value": "90+",
+      "label": "features shipped for MintPro"
+    },
+    {
+      "value": "600K+",
+      "label": "insurance agents on the platform"
+    }
+  ],
+  "links": {
+    "email": "kumarshanbhag302@gmail.com",
+    "linkedin": "https://linkedin.com/in/kumarshanbhag",
+    "github": "https://github.com/Kumarshanbhag",
+    "website": "",
+    "resume": ""
+  }
+}

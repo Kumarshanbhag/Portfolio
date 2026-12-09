@@ -1,0 +1,18 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+.theme :global(.rv){transform-origin:top}
+.theme :global(.og-hero){position:relative;display:grid;gap:20px;padding:clamp(48px,10vw,130px) 0 60px}
+.theme :global(.og-shapes){position:absolute;right:0;top:8%;width:min(46vw,440px);aspect-ratio:1;z-index:-1;animation:float 14s ease-in-out infinite}
+.theme :global(.og-shapes) i{position:absolute;inset:0;display:block}
+.theme :global(.og-shapes) i:nth-child(1){background:var(--accent);clip-path:polygon(50% 0,100% 50%,50% 100%)}
+.theme :global(.og-shapes) i:nth-child(2){background:var(--accent2);clip-path:polygon(50% 0,0 50%,50% 100%);opacity:.85}
+.theme :global(.og-shapes) i:nth-child(3){background:color-mix(in srgb,var(--fg) 16%,transparent);clip-path:polygon(0 50%,50% 100%,100% 50%,50% 64%)}
+.theme :global(.hero-name){font-size:clamp(3rem,11vw,9rem);line-height:.95}
+.theme :global(.folds){display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px}
+.theme :global(.fold){position:relative;display:grid;gap:10px;align-content:start;padding:14px 14px 20px;background:var(--card);text-decoration:none;clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,0 100%);transition:transform .9s var(--e)}
+.theme :global(.fold):hover{transform:translateY(-8px)}
+.theme :global(.fold)::after,.theme :global(.og-sheet)::after{content:"";position:absolute;right:0;top:0;border:20px solid;border-color:transparent transparent color-mix(in srgb,var(--accent) 70%,var(--card)) color-mix(in srgb,var(--accent) 70%,var(--card))}
+.theme :global(.fold) h3{margin:0;font-size:1.3rem}
+.theme :global(.fold) p{margin:0;color:var(--muted);font-size:.9rem}
+.theme :global(.og-sheet){position:relative;background:var(--card);padding:clamp(24px,5vw,64px);clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,0 100%);display:grid;gap:28px}
+.theme :global(.btn){clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
+.theme :global(.tr){transform:translateY(-100%);background:var(--accent);color:var(--on)}

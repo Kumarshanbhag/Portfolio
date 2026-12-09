@@ -1,0 +1,38 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+.theme :global(.wd){overflow:visible}
+.theme :global(.tr){transform:translateY(-100%);background:var(--accent);color:var(--on)}
+.theme{font-size:20px;line-height:1.4;background-image:radial-gradient(rgba(0,0,0,.08) 1px,transparent 1px);background-size:5px 5px}
+.theme :global(.bar){background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;border:0}
+.theme :global(.brand){font-size:1.3rem}
+.theme :global(.links){gap:8px}
+.theme :global(.links) a{background:#ffe97a;color:#2a211a;font-size:1rem;padding:6px 14px;box-shadow:2px 3px 6px rgba(0,0,0,.25)}
+.theme :global(.links) a:nth-child(odd){transform:rotate(-3deg)}
+.theme :global(.links) a:nth-child(even){transform:rotate(2deg)}
+.theme :global(.links) a:nth-child(3n){background:#ffb3c7}
+.theme :global(.links) a:nth-child(4n){background:#b8e6d4}
+.theme :global(.links) a[aria-current]{outline:3px solid var(--accent);color:#2a211a}
+.theme :global(.ind),.theme :global(.links) a em{display:none}
+.theme :global(.sb-hero){display:grid;gap:14px;padding:clamp(36px,7vw,90px) 0 20px}
+.theme :global(.hero-name){font-size:clamp(3rem,12vw,9.4rem);line-height:1;transform:rotate(-2deg);color:var(--accent)}
+.theme :global(.polas){display:flex;align-items:start;flex-wrap:wrap;justify-content:center;gap:14px 0;padding:10px 8px}
+.theme :global(.pola){position:relative;flex:0 1 290px;margin:0 -8px;display:grid;gap:6px;padding:12px 12px 16px;background:#fff;color:#222;text-decoration:none;box-shadow:0 14px 26px -10px rgba(0,0,0,.5);transition:transform .7s var(--e)}
+.theme :global(.pola):nth-child(3n+1){transform:rotate(-5deg)}
+.theme :global(.pola):nth-child(3n+2){transform:rotate(3deg) translateY(14px)}
+.theme :global(.pola):nth-child(3n){transform:rotate(-1.5deg)}
+.theme :global(.pola):hover{transform:scale(1.06);z-index:3}
+.theme :global(.pola) span{font-family:var(--display);font-size:1.3rem;line-height:1.1}
+.theme :global(.pola) small{font-size:.95rem;color:#666}
+.theme :global(.sb-desk){display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
+.theme :global(.sb-paper){background:var(--card);padding:clamp(22px,4vw,44px);box-shadow:0 14px 26px -12px rgba(0,0,0,.45);transform:rotate(-1deg);display:grid;gap:14px}
+.theme :global(.sb-p){margin:0;font-size:1.25rem}
+.theme :global(.sb-notes){list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:16px}
+.theme :global(.sb-notes) li{width:150px;aspect-ratio:1;background:#ffe97a;color:#2a211a;padding:14px;display:grid;align-content:center;gap:4px;box-shadow:3px 6px 10px rgba(0,0,0,.3);transform:rotate(-4deg)}
+.theme :global(.sb-notes) li:nth-child(2){background:#ffb3c7;transform:rotate(4deg)}
+.theme :global(.sb-notes) li:nth-child(3){background:#b8e6d4;transform:rotate(-2deg)}
+.theme :global(.sb-notes) b{font-family:var(--display);font-weight:400;font-size:2rem;line-height:1}
+.theme :global(.sb-notes) span{font-size:1rem;line-height:1.1}
+.theme :global(.btn){font-family:var(--display);border-width:3px;border-radius:255px 15px 225px 15px/15px 225px 15px 255px}
+.theme :global(.tr){background:#ffe97a;color:#2a211a}
+@media (max-width:760px){
+  .theme :global(.sb-desk){grid-template-columns:minmax(0,1fr)}
+}

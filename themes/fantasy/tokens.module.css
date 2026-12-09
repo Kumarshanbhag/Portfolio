@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),serif;--body:var(--f-body),Georgia,serif;--hw:700;--ht:.01em;--tt:none;--r:2px;--rb:2px;--rvn:rv-soft;--rvd:1.4s;--chn:ch-soft;--chd:1.5s}
+/* Parchment */
+.theme[data-palette="0"]{--bg:#efe3c8;--fg:#2e2416;--muted:#6f5f45;--accent:#9a6a14;--accent2:#7a1f1f;--line:rgba(46,36,22,.22);--card:#f7eed8;--solid:#f7eed8;--on:#ffffff;--ibg:#2e2416;--ifg:#efe3c8;color-scheme:light}
+/* Midnight tome */
+.theme[data-palette="1"]{--bg:#141021;--fg:#eadfc6;--muted:#a39a86;--accent:#e0b14a;--accent2:#6d4bd0;--line:rgba(234,223,198,.2);--card:#1c1730;--solid:#1c1730;--on:#1c1404;--ibg:#eadfc6;--ifg:#141021;color-scheme:dark}
+/* Emerald */
+.theme[data-palette="2"]{--bg:#e6e9d8;--fg:#1f2b1f;--muted:#5d6a58;--accent:#1f6b4a;--accent2:#8a5a12;--line:rgba(31,43,31,.22);--card:#f1f3e6;--solid:#f1f3e6;--on:#ffffff;--ibg:#1f2b1f;--ifg:#e6e9d8;color-scheme:light}

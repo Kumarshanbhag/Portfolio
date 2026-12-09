@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),sans-serif;--body:var(--f-display),sans-serif;--hw:800;--ht:-.03em;--r:18px;--rb:999px;--rvn:rv-deal;--rvd:.8s}
+/* Holo */
+.theme[data-palette="0"]{--bg:#0e0f1a;--fg:#f4f4ff;--muted:#9697b5;--accent:#8b7bff;--accent2:#3ee6c1;--line:color-mix(in srgb,#f4f4ff 18%,transparent);--card:#181a2e;--solid:#181a2e;--on:#0e0f1a;--ibg:#f4f4ff;--ifg:#0e0f1a;color-scheme:dark}
+/* Gold */
+.theme[data-palette="1"]{--bg:#17130a;--fg:#fff6de;--muted:#b5a680;--accent:#f2c14e;--accent2:#e2573b;--line:color-mix(in srgb,#fff6de 18%,transparent);--card:#231d0f;--solid:#231d0f;--on:#17130a;--ibg:#fff6de;--ifg:#17130a;color-scheme:dark}
+/* Felt */
+.theme[data-palette="2"]{--bg:#1f5d3a;--fg:#f5fff8;--muted:#b5d6c2;--accent:#ffd24d;--accent2:#ff6b6b;--line:color-mix(in srgb,#f5fff8 18%,transparent);--card:#174a2d;--solid:#174a2d;--on:#1f5d3a;--ibg:#f5fff8;--ifg:#1f5d3a;color-scheme:dark}

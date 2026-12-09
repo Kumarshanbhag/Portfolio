@@ -1,0 +1,86 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+@keyframes float{50%{transform:translate(-4%,5%) scale(1.06)}}
+.theme :global(.deco) i{display:block;border-radius:50%;animation:float 30s ease-in-out infinite;will-change:transform}
+.theme :global(.deco) i:nth-child(1){width:70vmax;height:70vmax;right:-35vmax;top:-30vmax;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 22%,transparent),transparent)}
+.theme :global(.deco) i:nth-child(2){width:70vmax;height:70vmax;left:-35vmax;bottom:-35vmax;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent2) 20%,transparent),transparent);animation-direction:reverse}
+.theme:global(.n-top) :global(.bar),.theme:global(.n-menu) :global(.bar),.theme:global(.n-dock) :global(.bar){top:12px;margin:12px auto 0;width:min(var(--max),calc(100% - 24px));height:60px;border-radius:999px;background:color-mix(in srgb,var(--card) 86%,transparent);border:1px solid var(--line);padding:0 10px 0 12px}
+.theme :global(.brand){font-weight:600;font-size:.8rem}
+.theme :global(.brand-mark){background:var(--accent);color:var(--on);font-size:.62rem}
+.theme :global(.links) a em{display:none}
+.theme :global(.ind){background:var(--fg)}
+.theme :global(.links) a[aria-current]{color:var(--bg)}
+.theme :global(.kick){font-family:var(--body);font-weight:600;letter-spacing:.12em}
+.theme :global(.home){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-top:8px}
+.theme :global(.home)>*{grid-column:1/-1;margin-top:0}
+.theme :global(.hero){grid-column:span 3;--fg:var(--ifg);--bg:var(--ibg);--muted:color-mix(in srgb,var(--ifg) 62%,var(--ibg));--line:color-mix(in srgb,var(--ifg) 22%,transparent);background:var(--ibg);color:var(--ifg);border-radius:32px;padding:clamp(24px,4vw,52px);align-content:space-between;min-height:min(72vh,620px);overflow:hidden}
+.theme :global(.hero) :global(.rot){color:var(--ifg);opacity:.6}
+.theme :global(.hero-name){font-size:clamp(2.2rem,7.4vw,6.4rem);line-height:.98}
+.theme :global(.hero-role){font-family:var(--body);font-size:clamp(1rem,1.8vw,1.3rem);letter-spacing:-.01em}
+.theme :global(.hero-stats){grid-column:span 1;border:1px solid var(--line);background:var(--card);border-radius:32px;padding:clamp(8px,1.6vw,20px) clamp(20px,2.4vw,32px);display:grid;align-content:center}
+.theme :global(.hero-stats) :global(.stats){grid-template-columns:minmax(0,1fr)}
+.theme :global(.hero-stats) li+li{border-top:1px solid var(--line)}
+.theme :global(.stat-v){font-size:clamp(1.8rem,3vw,2.6rem)}
+.theme :global(.mq){margin-inline:0;border:1px solid var(--line);border-radius:999px;background:var(--card);padding:14px 0}
+.theme :global(.mq) span{font-family:var(--body);font-size:.95rem}
+.theme :global(.home)>:global(.sec){background:var(--card);border:1px solid var(--line);border-radius:32px;padding:clamp(24px,4vw,56px)}
+.theme :global(.home)>:global(.sec):global(.work){background:none;border:0;padding:clamp(24px,4vw,48px) 0}
+.theme :global(.sec-title){font-size:clamp(1.6rem,4.2vw,3.2rem)}
+.theme :global(.page-title){font-size:clamp(2.2rem,8vw,6.2rem)}
+.theme :global(.block-h){font-size:clamp(1.3rem,2.6vw,1.9rem)}
+.theme :global(.card) :is(h3,h4),.theme :global(.rows) h4{font-size:1rem;letter-spacing:-.03em;line-height:1.35}
+.theme :global(.cover){margin:10px 10px 0;border-radius:20px}
+.theme :global(.big-p),.theme :global(.story) p:first-child{font-weight:500}
+.theme :global(.band){border:0;background:var(--accent);--fg:var(--on);--bg:var(--accent);--muted:var(--on);--accent:var(--ibg);--on:var(--ifg);color:var(--fg);border-radius:32px;padding:clamp(28px,5vw,72px)}
+.theme :global(.band) h2{font-size:clamp(2rem,7vw,5.6rem);line-height:1}
+.theme :global(.wordmark){font-size:clamp(1.8rem,8.2vw,7rem)}
+.theme :global(.tl-item) h3{font-size:clamp(1.4rem,3.4vw,2.4rem)}
+.theme :global(.contact-list) a,.theme :global(.pager) span{letter-spacing:-.04em}
+.theme :global(.tr){border-radius:40px 40px 0 0}
+@media (max-width:980px){
+  .theme :global(.hero),.theme :global(.hero-stats){grid-column:1/-1}
+  .theme :global(.hero){min-height:440px}
+  .theme :global(.hero-stats) :global(.stats){grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+  .theme :global(.hero-stats) li+li{border-top:0}
+}
+@media (max-width:760px){
+  .theme :global(.hero-name){font-size:clamp(2.2rem,11vw,6.4rem)}
+  .theme:global(.n-top) :global(.bar),.theme:global(.n-menu) :global(.bar),.theme:global(.n-dock) :global(.bar){height:56px}
+  .theme :global(.hero),.theme :global(.hero-stats),.theme :global(.home)>:global(.sec),.theme :global(.band){border-radius:26px}
+}
+.theme :global(.feat) :global(.cover){margin:10px;border-radius:20px}
+.theme :global(.home){display:block;padding-top:0}
+.theme :global(.home)>*{margin-top:0}
+.theme :global(.mosaic){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-top:8px;grid-auto-flow:dense}
+.theme :global(.tl){position:relative;display:flex;flex-direction:column;gap:16px;border:1px solid var(--line);background:var(--card);border-radius:32px;padding:clamp(20px,2.6vw,36px);text-decoration:none;color:var(--fg);overflow:hidden;min-width:0;transition:transform .8s var(--e)}
+.theme a:global(.tl):hover{transform:translateY(-6px)}
+.theme :global(.w2){grid-column:span 2}
+.theme :global(.tl-hero){grid-column:span 3;grid-row:span 3;min-height:min(70vh,600px);justify-content:space-between;background:var(--ibg);color:var(--ifg);--fg:var(--ifg);--bg:var(--ibg);--muted:color-mix(in srgb,var(--ifg) 62%,var(--ibg));--line:color-mix(in srgb,var(--ifg) 22%,transparent);border-color:var(--ibg)}
+.theme :global(.tl-hero) :global(.rot){color:var(--ifg);opacity:.6}
+.theme :global(.tl-hero) :global(.kick){color:var(--ifg);opacity:.7}
+.theme :global(.tl-hero) :global(.hero-role){margin-top:14px}
+.theme :global(.tl-stat){justify-content:center;gap:8px}
+.theme :global(.tl-proj){padding:10px;gap:10px}
+.theme :global(.tl-proj) :global(.cover){border-radius:22px;flex:1;min-height:220px;aspect-ratio:auto;margin:0}
+.theme :global(.tl-cap){padding:4px 14px 12px}
+.theme :global(.tl-cap) h3{margin:0;font-family:var(--display);font-weight:600;letter-spacing:-.04em;font-size:1.02rem}
+.theme :global(.tl-cap) p{margin:4px 0 0;color:var(--muted);font-size:.84rem}
+.theme :global(.tl) h2{margin:0;font-family:var(--display);font-weight:600;letter-spacing:-.05em;font-size:clamp(1.05rem,1.8vw,1.4rem)}
+.theme :global(.tl) :global(.more){align-self:flex-start;margin-top:auto}
+.theme :global(.tl-p){font-size:1.08rem;line-height:1.5;margin:0;font-weight:500}
+.theme :global(.tl-all),.theme :global(.tl-cta){justify-content:space-between;min-height:200px}
+.theme :global(.tl-all) span,.theme :global(.tl-cta) span{font-size:2.4rem;line-height:1;align-self:flex-end;transition:transform .8s var(--e)}
+.theme a:global(.tl):hover>span{transform:translateX(8px)}
+.theme :global(.tl-cta){background:var(--accent);color:var(--on);border-color:var(--accent)}
+.theme :global(.tl-cta) h2{font-size:clamp(1.6rem,4vw,3rem);line-height:1}
+.theme :global(.tl) :global(.rows){border-top:0}
+.theme :global(.tl) :global(.rows) li:last-child{border-bottom:0}
+@media (max-width:980px){
+  .theme :global(.mosaic){grid-template-columns:repeat(2,minmax(0,1fr))}
+  .theme :global(.tl-hero){grid-column:span 2;grid-row:auto;min-height:440px}
+  .theme :global(.tl-stat):global(.lastodd),.theme :global(.tl-proj),.theme :global(.tl-all){grid-column:span 2}
+  .theme :global(.tl-all){min-height:0;flex-direction:row;align-items:center}
+}
+@media (max-width:760px){
+  .theme :global(.tl),.theme :global(.tl-hero){border-radius:26px}
+}
+.theme :global(.tnote){margin-bottom:12px}

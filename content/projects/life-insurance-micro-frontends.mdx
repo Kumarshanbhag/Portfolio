@@ -1,0 +1,15 @@
+---
+title: "Life Insurance Micro-frontends"
+kind: "Monorepo of 4 micro-frontend apps"
+summary: "The Life Insurance platform at Turtlemint, split into 4 micro-frontend apps in a pnpm monorepo so each product team can build and deploy on its own."
+tags: ["React", "TypeScript", "Micro-frontends", "pnpm", "Docker", "Kubernetes"]
+role: "Main frontend engineer"
+year: ""
+link: ""
+order: 1
+---
+
+- Merged 40+ pull requests across the 4 apps
+- Moved 3 legacy pages (landing, profile, policy tracking) over with no downtime, using Docker and Kubernetes ingress
+- Separated the Life product from the legacy codebase so releases ship faster
+- Cut landing-page image size by 76% (290 KB → 70 KB), preloaded fonts, deferred non-critical CSS and fixed layout shift

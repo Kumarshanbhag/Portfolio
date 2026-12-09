@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),serif;--body:var(--f-body),sans-serif;--hw:500;--ht:-.02em;--r:0px;--rb:0px;--rvn:rv-soft;--rvd:1.6s;--chn:ch-soft;--chd:1.6s;--max:1200px}
+/* White cube */
+.theme[data-palette="0"]{--bg:#f3f2ee;--fg:#161616;--muted:#706e69;--accent:#b3261e;--accent2:#8a7a55;--line:rgba(22,22,22,.14);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#161616;--ifg:#f3f2ee;color-scheme:light}
+/* Charcoal */
+.theme[data-palette="1"]{--bg:#1b1b1d;--fg:#f0ede6;--muted:#99968f;--accent:#d8b56a;--accent2:#b3261e;--line:rgba(240,237,230,.16);--card:#26262a;--solid:#26262a;--on:#1a1405;--ibg:#f0ede6;--ifg:#1b1b1d;color-scheme:dark}
+/* Sage wall */
+.theme[data-palette="2"]{--bg:#dfe4dc;--fg:#1c241e;--muted:#5d685e;--accent:#2f5d50;--accent2:#a8741a;--line:rgba(28,36,30,.16);--card:#f4f6f1;--solid:#f4f6f1;--on:#ffffff;--ibg:#1c241e;--ifg:#dfe4dc;color-scheme:light}

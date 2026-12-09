@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),cursive;--body:var(--f-body),Georgia,serif;--hw:700;--ht:-.01em;--tt:none;--r:4px;--rb:4px;--rvn:rv-grow;--rvd:1.2s;--chn:ch-soft;--chd:1.3s}
+/* Moss */
+.theme[data-palette="0"]{--bg:#f1ecdd;--fg:#2c3325;--muted:#646e58;--accent:#4f7a3a;--accent2:#b0703a;--line:rgba(44,51,37,.2);--card:#fbf8ee;--solid:#fbf8ee;--on:#ffffff;--ibg:#2c3325;--ifg:#f1ecdd;color-scheme:light}
+/* Autumn */
+.theme[data-palette="1"]{--bg:#f3e6d3;--fg:#3b2a1e;--muted:#7a6455;--accent:#c2571a;--accent2:#7a8b3a;--line:rgba(59,42,30,.2);--card:#fcf5ea;--solid:#fcf5ea;--on:#ffffff;--ibg:#3b2a1e;--ifg:#f3e6d3;color-scheme:light}
+/* Night forest */
+.theme[data-palette="2"]{--bg:#16201a;--fg:#e6ecd9;--muted:#9aa890;--accent:#9ccf6a;--accent2:#e3b45c;--line:rgba(230,236,217,.18);--card:#1d2a22;--solid:#1d2a22;--on:#11200c;--ibg:#e6ecd9;--ifg:#16201a;color-scheme:dark}

@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),system-ui,sans-serif;--body:var(--f-body),system-ui,sans-serif;--hw:600;--ht:-.055em;--r:28px;--rb:999px;--rvn:rv-scale;--rvd:1.1s}
+/* Sand */
+.theme[data-palette="0"]{--bg:#ece7df;--fg:#1d1b18;--muted:#6b655c;--accent:#2b4cff;--accent2:#ff7a3d;--line:#d9d2c7;--card:#fbf9f6;--solid:#fbf9f6;--on:#ffffff;--ibg:#1d1b18;--ifg:#ece7df;color-scheme:light}
+/* Night */
+.theme[data-palette="1"]{--bg:#121316;--fg:#f2f1ee;--muted:#9b9a96;--accent:#c6f35a;--accent2:#7aa2ff;--line:#2a2c31;--card:#1b1d21;--solid:#1b1d21;--on:#141a05;--ibg:#f2f1ee;--ifg:#121316;color-scheme:dark}
+/* Lilac */
+.theme[data-palette="2"]{--bg:#e9e4f7;--fg:#1f1836;--muted:#655c80;--accent:#ff6a3d;--accent2:#5b3df5;--line:#d3cbea;--card:#f7f4fd;--solid:#f7f4fd;--on:#ffffff;--ibg:#1f1836;--ifg:#e9e4f7;color-scheme:light}

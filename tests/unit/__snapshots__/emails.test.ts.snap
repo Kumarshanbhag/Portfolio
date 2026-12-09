@@ -1,0 +1,53 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`email templates > auto-reply never includes the visitor's name or message 1`] = `
+"<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body style="margin:0;padding:0;background:#f4f4f5;font-family:-apple-system,BlinkMacSystemFont,&#39;Segoe UI&#39;,Roboto,Helvetica,Arial,sans-serif;color:#18181b">
+<div style="display:none;max-height:0;overflow:hidden">Your message was received.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f4f5"><tr><td align="center" style="padding:32px 16px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border:1px solid #e4e4e7;border-radius:8px">
+<tr><td style="padding:32px;font-size:16px;line-height:1.6"><p style="margin:0 0 16px">Hi,</p>
+<p style="margin:0 0 16px">Thanks for getting in touch about “Collaboration”. I’ve received your message and will reply to this address soon.</p>
+<p style="margin:0 0 24px">— Kumar Shanbhag</p>
+<p style="color:#52525b;font-size:14px;margin:0">If you didn’t send a message through my portfolio, you can ignore this email.</p></td></tr>
+</table></td></tr></table>
+</body></html>"
+`;
+
+exports[`email templates > auto-reply never includes the visitor's name or message 2`] = `
+"Hi,
+
+Thanks for getting in touch about “Collaboration”. I’ve received your message and will reply to this address soon.
+
+— Kumar Shanbhag
+
+If you didn’t send a message through my portfolio, you can ignore this email."
+`;
+
+exports[`email templates > notification escapes the visitor's input 1`] = `
+"<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body style="margin:0;padding:0;background:#f4f4f5;font-family:-apple-system,BlinkMacSystemFont,&#39;Segoe UI&#39;,Roboto,Helvetica,Arial,sans-serif;color:#18181b">
+<div style="display:none;max-height:0;overflow:hidden">Collaboration from Asha &lt;b&gt;Rao&lt;/b&gt;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f4f5"><tr><td align="center" style="padding:32px 16px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border:1px solid #e4e4e7;border-radius:8px">
+<tr><td style="padding:32px;font-size:16px;line-height:1.6"><h1 style="font-size:20px;margin:0 0 16px">New message from your portfolio</h1>
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom:20px"><tr><td style="color:#52525b;font-size:14px;padding:2px 16px 2px 0;vertical-align:top">Name</td><td style="padding:2px 0">Asha &lt;b&gt;Rao&lt;/b&gt;</td></tr><tr><td style="color:#52525b;font-size:14px;padding:2px 16px 2px 0;vertical-align:top">Email</td><td style="padding:2px 0">asha@example.com</td></tr><tr><td style="color:#52525b;font-size:14px;padding:2px 16px 2px 0;vertical-align:top">Topic</td><td style="padding:2px 0">Collaboration</td></tr></table>
+<div style="white-space:pre-wrap;padding:16px;background:#f4f4f5;border-radius:6px">Hello!
+&lt;script&gt;alert(1)&lt;/script&gt; Let&#39;s talk about a project.</div>
+<p style="color:#52525b;font-size:14px;margin:20px 0 0">Reply to this email to answer Asha &lt;b&gt;Rao&lt;/b&gt; directly.</p></td></tr>
+</table></td></tr></table>
+</body></html>"
+`;
+
+exports[`email templates > notification escapes the visitor's input 2`] = `
+"Name: Asha <b>Rao</b>
+Email: asha@example.com
+Topic: Collaboration
+
+Hello!
+<script>alert(1)</script> Let's talk about a project.
+
+Reply to this email to answer Asha <b>Rao</b> directly."
+`;

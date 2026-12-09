@@ -1,0 +1,38 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+.theme :global(.wd){overflow:visible}
+.theme :global(.bar){position:sticky;height:auto;flex-wrap:wrap;justify-content:center;padding-block:18px 0;row-gap:12px;background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:0}
+.theme :global(.brand){width:100%;justify-content:center;font-size:clamp(1.6rem,5vw,3.4rem);font-weight:900;border-bottom:1px solid var(--fg);padding-bottom:12px}
+.theme :global(.brand-mark),.theme :global(.links) a em,.theme :global(.ind){display:none}
+.theme:global(.n-top) :global(.links){margin:0;border-block:3px double var(--fg);width:100%;justify-content:center;padding:4px 0;order:3}
+.theme :global(.links) a{text-transform:uppercase;font-size:.7rem;letter-spacing:.12em}
+.theme :global(.links) a[aria-current]{color:var(--accent)}
+.theme :global(.actions){position:absolute;right:var(--pad);top:18px}
+.theme :global(.np-front){padding-top:24px}
+.theme :global(.np-date){display:flex;justify-content:space-between;gap:8px 12px;flex-wrap:wrap;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--fg);padding-bottom:8px;margin-bottom:22px}
+.theme :global(.hero-name){font-size:clamp(3rem,11vw,9.4rem);line-height:.92;text-align:center}
+.theme :global(.np-deck){text-align:center;font-style:italic;font-size:clamp(1.1rem,2.2vw,1.5rem);margin:18px auto 28px;max-width:50ch}
+.theme :global(.np-cols){display:grid;grid-template-columns:2fr 1fr;border-top:3px double var(--fg)}
+.theme :global(.np-cols)>*{padding:22px;min-width:0}
+.theme :global(.np-cols)>*+*{border-left:1px solid var(--fg)}
+.theme :global(.np-cols)>:first-child{padding-left:0}
+.theme :global(.np-lead) a{text-decoration:none;display:grid;gap:12px}
+.theme :global(.np-lead) h2{font-family:var(--display);font-size:1.9rem;line-height:1.05;margin:0}
+.theme :global(.np-lead) p{margin:0;color:var(--muted)}
+.theme :global(.np-side) h3{font-family:var(--display);font-size:1.05rem;margin:0 0 12px;text-transform:uppercase;letter-spacing:.06em;border-bottom:1px solid var(--fg);padding-bottom:6px}
+.theme :global(.np-list){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));border-top:1px solid var(--fg)}
+.theme :global(.np-s){padding:20px;text-decoration:none;border-bottom:1px solid var(--fg);display:grid;gap:8px;align-content:start}
+.theme :global(.np-s) h3{font-family:var(--display);font-size:1.5rem;line-height:1.1;margin:0;transition:color .4s}
+.theme :global(.np-s):hover h3{color:var(--accent)}
+.theme :global(.np-s) p{margin:0;font-size:.92rem;color:var(--muted)}
+.theme :global(.np-s) small{font-style:italic}
+.theme :global(.sec-title){font-size:clamp(1.6rem,4vw,2.8rem)}
+.theme :global(.sec-head){border-bottom:3px double var(--fg);padding-bottom:10px}
+.theme :global(.tr){transform:scaleY(0);transform-origin:top;background:var(--fg);color:var(--bg)}
+@media (max-width:760px){
+  .theme :global(.np-cols){grid-template-columns:minmax(0,1fr)}
+  .theme :global(.np-cols)>*{padding:20px 0}
+  .theme :global(.np-cols)>*+*{border-left:0;border-top:1px solid var(--fg)}
+  .theme :global(.brand){width:auto;border:0;padding:0;justify-content:flex-start;font-size:1.5rem}
+  .theme :global(.actions){position:static}
+  .theme :global(.bar){justify-content:space-between;padding-bottom:12px;border-bottom:3px double var(--fg)}
+}

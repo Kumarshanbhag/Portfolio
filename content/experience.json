@@ -1,0 +1,35 @@
+[
+  {
+    "role": "Software Engineer",
+    "company": "Turtlemint",
+    "period": "Jul 2021 – Present",
+    "location": "Mumbai",
+    "points": [
+      "Main frontend engineer for the Life Insurance platform, a pnpm monorepo of 4 micro-frontend apps; merged 40+ pull requests so each product team can build and deploy on its own.",
+      "Moved 3 legacy pages (landing, profile, policy tracking) to micro-frontends with no downtime, using Docker and Kubernetes ingress.",
+      "Built a pre-approved term insurance journey end to end (quotes, guided tour, checkout) that skips medical underwriting so customers can buy faster.",
+      "Delivered 90+ features for MintPro, the web app 600K+ insurance agents across India use to sign up, sell policies and manage customers.",
+      "Built an automated 6-step digital KYC flow (Aadhaar OCR, PAN, bank account, DigiLocker, education, selfie) so agents can be onboarded and selling the same day.",
+      "Improved Core Web Vitals on the Life landing pages: cut image size by 76% (290 KB → 70 KB), preloaded fonts, deferred non-critical CSS and fixed layout shift.",
+      "Only frontend engineer for 3+ bank and insurer clients at once, including health insurance inside Federal Bank's net banking and Arabic (RTL) checkout pages for a Middle East insurer.",
+      "Brought SCA vulnerabilities to zero, added Trivy container scanning and encrypted customer PII in admin dashboards with AES."
+    ]
+  },
+  {
+    "role": "Software Engineer Intern",
+    "company": "Turtlemint",
+    "period": "Dec 2020 – Jun 2021",
+    "location": "Mumbai",
+    "points": []
+  },
+  {
+    "role": "Full Stack Intern",
+    "company": "Bridgelabz Solutions",
+    "period": "Jan 2020 – Dec 2020",
+    "location": "",
+    "points": [
+      "Built full-stack applications with Spring Boot REST APIs and React.js using test-driven development (JUnit).",
+      "Applied core Java, OOP and SOLID design principles in problem-solving applications such as a parking lot and a cab invoice generator."
+    ]
+  }
+]

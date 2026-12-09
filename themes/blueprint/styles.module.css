@@ -1,0 +1,46 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+.theme{font-size:14.5px;background-image:linear-gradient(color-mix(in srgb,var(--fg) 8%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--fg) 8%,transparent) 1px,transparent 1px),linear-gradient(color-mix(in srgb,var(--fg) 3.5%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--fg) 3.5%,transparent) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.theme :global(.bar){background:color-mix(in srgb,var(--solid) 88%,transparent)}
+.theme :global(.brand){text-transform:uppercase;letter-spacing:.08em;font-size:1.05rem;font-weight:600}
+.theme :global(.brand-mark){background:none;border:1px solid var(--accent);color:var(--accent)}
+.theme :global(.links) a{text-transform:uppercase;letter-spacing:.14em;font-size:.68rem}
+.theme :global(.ind){background:none;border:1px solid var(--accent)}
+.theme :global(.links) a[aria-current]{color:var(--accent)}
+.theme :global(.kick){color:var(--accent)}
+.theme :global(.hero-name){font-size:clamp(4rem,15.5vw,13rem);line-height:.84}
+.theme :global(.page-title){font-size:clamp(3.6rem,13vw,10rem);line-height:.86}
+.theme :global(.hero),.theme :global(.page-head){padding-left:clamp(16px,3vw,36px);border-left:1px solid var(--accent)}
+.theme :global(.hero-role){font-family:var(--body);font-size:clamp(1rem,1.8vw,1.25rem);letter-spacing:0;font-weight:400}
+.theme :global(.stats) li{padding-left:18px;border-left:1px dashed var(--line)}
+.theme :global(.stat-v){font-size:clamp(2.4rem,5vw,4rem)}
+.theme :global(.card){overflow:visible;background:var(--card)}
+.theme :global(.card)::before,.theme :global(.card)::after{content:"";position:absolute;z-index:2;width:12px;height:12px;border:solid var(--accent);transition:width .8s var(--e),height .8s var(--e)}
+.theme :global(.card)::before{top:-1px;left:-1px;border-width:1px 0 0 1px}
+.theme :global(.card)::after{right:-1px;bottom:-1px;border-width:0 1px 1px 0}
+.theme a:global(.card):hover::before,.theme a:global(.card):hover::after{width:36px;height:36px}
+.theme :global(.card) :is(h3,h4),.theme :global(.rows) h4{font-size:1.7rem;letter-spacing:.01em}
+.theme :global(.num)::before{content:"DWG-"}
+.theme :global(.num){color:var(--accent)}
+.theme :global(.chips) li,.theme :global(.chip-btn){border-style:dashed}
+.theme :global(.btn){border-color:var(--accent);color:var(--accent);text-transform:uppercase;letter-spacing:.14em;font-size:.7rem}
+.theme :global(.btn):global(.primary){background:var(--accent);color:var(--on)}
+.theme :global(.btn):global(.primary)::before{background:var(--fg)}
+.theme :global(.btn):global(.primary):hover{color:var(--bg);border-color:var(--fg)}
+.theme :global(.big-p),.theme :global(.story) p:first-child{font-size:1.1rem;line-height:1.7;letter-spacing:0}
+.theme :global(.mq) span{text-transform:uppercase;letter-spacing:.06em}
+.theme :global(.band) h2{color:var(--accent)}
+.theme :global(.tr){background:var(--solid);color:var(--accent);transform:translateX(-100%);border-right:1px solid var(--accent)}
+.theme :global(.feat){overflow:hidden}
+.theme :global(.sheetframe){border:1px solid var(--line);outline:1px solid var(--line);outline-offset:6px;padding:clamp(14px,3vw,44px);margin-top:20px}
+.theme :global(.sheetframe) :global(.hero){padding-top:clamp(28px,5vw,72px)}
+.theme :global(.dimline){position:relative;height:22px;border-inline:1px solid var(--accent);display:grid;place-items:center;font-size:.6rem;letter-spacing:.22em;color:var(--accent)}
+.theme :global(.dimline)::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--accent);opacity:.6}
+.theme :global(.dimline) span{position:relative;background:var(--bg);padding:0 12px}
+.theme :global(.sheets){display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:clamp(20px,3vw,32px)}
+.theme :global(.sheet){display:block;text-decoration:none;border:1px solid var(--accent);background:var(--card);transition:transform .8s var(--e)}
+.theme :global(.sheet):hover{transform:translateY(-6px)}
+.theme :global(.sheet-tb){display:grid;grid-template-columns:1.5fr .7fr}
+.theme :global(.sheet-tb) span{padding:10px 14px;border-top:1px solid var(--line);font-size:.82rem;min-width:0}
+.theme :global(.sheet-tb) span:nth-child(odd){border-right:1px solid var(--line)}
+.theme :global(.sheet-tb) small{display:block;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.theme :global(.sheet-tb) :global(.big){display:block;font-family:var(--display);font-weight:600;font-size:1.5rem;text-transform:uppercase;line-height:1.1}

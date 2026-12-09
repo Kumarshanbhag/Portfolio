@@ -1,0 +1,31 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+.theme :global(.hero-name) :global(.wd):last-child{color:var(--accent)}
+.theme :global(.links) a{text-transform:uppercase;font-size:.72rem;font-weight:600;letter-spacing:.1em}
+.theme :global(.brand){text-transform:uppercase;font-weight:900;letter-spacing:-.02em}
+.theme :global(.btn),.theme :global(.more),.theme :global(.chip-btn){text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
+.theme :global(.grid-cards){grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:clamp(36px,5vw,72px) clamp(20px,2.4vw,32px)}
+.theme :global(.card){border:0;background:none}
+.theme :global(.card-b){padding:20px 0 0;border-top:1px solid var(--fg);margin-top:16px}
+.theme :global(.card) :is(h3,h4){font-size:clamp(1.6rem,3vw,2.4rem)}
+.theme :global(.cover){aspect-ratio:16/11}
+.theme :global(.stat-v){color:var(--fg)}
+.theme :global(.band){border-top:0;background:var(--ibg);--fg:var(--ifg);--bg:var(--ibg);--muted:color-mix(in srgb,var(--ifg) 62%,var(--ibg));color:var(--ifg);margin-inline:calc(-1 * var(--pad));padding:clamp(48px,8vw,112px) var(--pad)}
+.theme :global(.tr){background:var(--accent);color:var(--on)}
+.theme :global(.ix){list-style:none;margin:0;padding:0;border-top:1px solid var(--fg)}
+.theme :global(.ix) li{border-bottom:1px solid var(--fg)}
+.theme :global(.ix) a{position:relative;display:grid;grid-template-columns:56px minmax(0,1.5fr) minmax(0,1fr) 40px;align-items:center;gap:16px;padding:clamp(18px,2.6vw,34px) 0;text-decoration:none;transition:padding .7s var(--e),color .5s}
+.theme :global(.ix) a:hover{padding-inline:18px;color:var(--accent)}
+.theme :global(.ix-t){font-family:var(--display);font-weight:var(--hw);letter-spacing:var(--ht);text-transform:var(--tt);font-size:clamp(1.7rem,5.4vw,4.6rem);line-height:.95;overflow-wrap:anywhere}
+.theme :global(.ix-k){color:var(--muted);font-size:.9rem}
+.theme :global(.ix-a){font-size:1.5rem;justify-self:end;transition:transform .7s var(--e)}
+.theme :global(.ix) a:hover :global(.ix-a){transform:rotate(45deg)}
+.theme :global(.ix-m){position:absolute;right:14%;top:50%;width:300px;transform:translateY(-50%) scale(.9) rotate(-5deg);opacity:0;pointer-events:none;z-index:3;transition:opacity .5s,transform .9s var(--e);box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.theme :global(.ix) a:hover :global(.ix-m){opacity:1;transform:translateY(-50%) rotate(-2deg)}
+.theme :global(.nums){border-block:1px solid var(--fg)}
+.theme :global(.nums) :global(.stat-v){font-size:clamp(3rem,9vw,7.4rem);color:var(--accent)}
+@media (max-width:760px){
+  .theme :global(.ix) a{grid-template-columns:30px minmax(0,1fr) 96px;gap:4px 12px}
+  .theme :global(.ix-k){grid-column:2;font-size:.8rem}
+  .theme :global(.ix-a){display:none}
+  .theme :global(.ix-m){position:static;opacity:1;transform:none!important;width:96px;grid-column:3;grid-row:1/3;box-shadow:none}
+}

@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),Georgia,serif;--body:var(--f-body),Georgia,serif;--hw:900;--ht:-.02em;--r:0px;--rb:0px;--rvn:rv-soft;--rvd:1s;--chn:ch-soft;--max:1240px}
+/* Newsprint */
+.theme[data-palette="0"]{--bg:#f2efe6;--fg:#151515;--muted:#5f5c55;--accent:#a11212;--accent2:#151515;--line:color-mix(in srgb,#151515 18%,transparent);--card:#f8f6ef;--solid:#f8f6ef;--on:#ffffff;--ibg:#151515;--ifg:#f2efe6;color-scheme:light}
+/* Pink sheet */
+.theme[data-palette="1"]{--bg:#fbe9dc;--fg:#1a1410;--muted:#6b5a50;--accent:#0f4c81;--accent2:#1a1410;--line:color-mix(in srgb,#1a1410 18%,transparent);--card:#fdf3ea;--solid:#fdf3ea;--on:#ffffff;--ibg:#1a1410;--ifg:#fbe9dc;color-scheme:light}
+/* Night edition */
+.theme[data-palette="2"]{--bg:#151515;--fg:#f2efe6;--muted:#a09c92;--accent:#e8c468;--accent2:#f2efe6;--line:color-mix(in srgb,#f2efe6 18%,transparent);--card:#1e1e1e;--solid:#1e1e1e;--on:#151515;--ibg:#f2efe6;--ifg:#151515;color-scheme:dark}

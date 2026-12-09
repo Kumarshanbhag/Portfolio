@@ -1,0 +1,25 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+@keyframes bob2{50%{transform:translateY(-10px)}}
+@keyframes tw{50%{opacity:.25}}
+.theme :global(.wd){overflow:visible}
+.theme :global(.deco){display:block}
+.theme :global(.tr){transform:none;opacity:0;background:var(--bg)}
+.theme :global(.deco) i:nth-child(-n+2){display:block;width:2px;height:2px;border-radius:50%;background:#fff;left:8%;top:14%;box-shadow:12vw 8vh #fff,30vw 40vh #fff,55vw 12vh #fff,70vw 60vh #fff,82vw 28vh #fff,20vw 70vh #fff,44vw 82vh #fff,64vw 34vh #fff,5vw 50vh #fff,88vw 76vh #fff;animation:tw 4s ease-in-out infinite}
+.theme :global(.deco) i:nth-child(2){left:3%;top:6%;box-shadow:18vw 22vh #fff,36vw 6vh #fff,48vw 52vh #fff,76vw 16vh #fff,90vw 48vh #fff,26vw 88vh #fff,60vw 74vh #fff,14vw 36vh #fff;animation-delay:-2s}
+.theme :global(.hero){justify-items:center;text-align:center}
+.theme :global(.hero-top){justify-content:center;gap:10px 28px}
+.theme :global(.hero-foot){grid-template-columns:minmax(0,1fr);justify-items:center;gap:24px}
+.theme :global(.hero-side){justify-items:center}
+.theme :global(.cta){justify-content:center}
+.theme :global(.hero-name){font-size:clamp(2.4rem,10vw,8.4rem);line-height:1.02}
+.theme :global(.hero-name) :global(.wd):last-child{font-weight:700}
+.theme :global(.sec-title){font-size:clamp(1.5rem,4.6vw,3.4rem);letter-spacing:.1em}
+.theme :global(.planets){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,180px),1fr));gap:44px 20px}
+.theme :global(.planet){display:grid;justify-items:center;align-content:start;text-align:center;gap:10px;text-decoration:none}
+.theme :global(.orb){position:relative;display:block;width:120px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 30%,hsl(var(--h) 90% 78%),hsl(var(--h) 70% 45%) 45%,hsl(var(--h) 60% 14%) 100%);box-shadow:0 0 40px hsl(var(--h) 80% 55% / .45);animation:bob2 6s ease-in-out infinite}
+.theme :global(.planet):nth-child(even) :global(.orb){width:92px;animation-delay:-3s}
+.theme :global(.planet):nth-child(3n) :global(.orb)::after{content:"";position:absolute;inset:38% -28%;border:2px solid hsl(var(--h) 80% 80% / .7);border-radius:50%;transform:rotate(-18deg)}
+.theme :global(.planet) h3{margin:6px 0 0;font-weight:600;letter-spacing:.1em;font-size:.88rem;text-transform:uppercase}
+.theme :global(.planet) p{margin:0;color:var(--muted);font-size:.8rem}
+.theme :global(.band){text-align:center;justify-items:center}
+.theme :global(.band) :global(.btn){justify-self:center}

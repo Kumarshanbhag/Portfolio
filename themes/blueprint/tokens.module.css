@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--mono:var(--f-body);--display:var(--f-display),"Arial Narrow",sans-serif;--body:var(--f-body),ui-monospace,monospace;--hw:600;--ht:0em;--tt:uppercase;--rvn:rv-side;--rvd:1s;--chn:ch-side}
+/* Cyan */
+.theme[data-palette="0"]{--bg:#0d2e57;--fg:#e8f1ff;--muted:#a3bde0;--accent:#7fd3ff;--accent2:#ffd166;--line:rgba(200,225,255,.32);--card:rgba(9,35,68,.85);--solid:#0a2448;--on:#06203f;--ibg:#e8f1ff;--ifg:#0d2e57;color-scheme:dark}
+/* Vellum */
+.theme[data-palette="1"]{--bg:#eef1f4;--fg:#12305c;--muted:#576e90;--accent:#1f5fd0;--accent2:#e2571b;--line:rgba(18,48,92,.3);--card:rgba(255,255,255,.8);--solid:#ffffff;--on:#ffffff;--ibg:#12305c;--ifg:#eef1f4;color-scheme:light}
+/* Graphite */
+.theme[data-palette="2"]{--bg:#1a1c1f;--fg:#eceae4;--muted:#9b9a94;--accent:#ff8a3d;--accent2:#7fd3ff;--line:rgba(236,234,228,.24);--card:rgba(16,17,19,.85);--solid:#121315;--on:#1a1208;--ibg:#eceae4;--ifg:#1a1c1f;color-scheme:dark}

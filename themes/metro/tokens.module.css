@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),sans-serif;--body:var(--f-display),sans-serif;--hw:800;--ht:-.03em;--r:10px;--rb:8px;--rvn:rv-side;--rvd:.9s;--chn:ch-side}
+/* Day */
+.theme[data-palette="0"]{--bg:#f5f5f2;--fg:#111827;--muted:#5b6474;--accent:#e11d48;--accent2:#2563eb;--line:color-mix(in srgb,#111827 18%,transparent);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#111827;--ifg:#f5f5f2;color-scheme:light}
+/* Night */
+.theme[data-palette="1"]{--bg:#0f172a;--fg:#f1f5f9;--muted:#94a3b8;--accent:#facc15;--accent2:#38bdf8;--line:color-mix(in srgb,#f1f5f9 18%,transparent);--card:#17223b;--solid:#17223b;--on:#0f172a;--ibg:#f1f5f9;--ifg:#0f172a;color-scheme:dark}
+/* Tile */
+.theme[data-palette="2"]{--bg:#e7efe9;--fg:#12251c;--muted:#58705f;--accent:#0f766e;--accent2:#ea580c;--line:color-mix(in srgb,#12251c 18%,transparent);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#12251c;--ifg:#e7efe9;color-scheme:light}

@@ -1,0 +1,60 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+@keyframes spin2{to{transform:rotate(360deg)}}
+@keyframes grow-x{from{transform:scaleX(0)}}
+@keyframes blink{50%{opacity:0}}
+.theme :global(.deco){display:block}
+.theme{font-size:15.5px}
+.theme :global(.deco) i:first-child{display:block;width:130vmax;height:130vmax;left:50%;top:50%;margin:-65vmax;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 300deg,color-mix(in srgb,var(--accent) 15%,transparent) 360deg);animation:spin2 10s linear infinite;will-change:transform}
+.theme :global(.deco) i:nth-child(2){display:block;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.028) 0 1px,transparent 1px 4px)}
+.theme :global(.brand){letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
+.theme :global(.brand-mark){clip-path:polygon(25% 0,100% 0,75% 100%,0 100%);background:var(--accent);color:var(--on);width:44px}
+.theme :global(.links) a{text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;font-weight:600}
+.theme:global(.n-dock) :global(.links){bottom:0;border-radius:0;clip-path:polygon(16px 0,calc(100% - 16px) 0,100% 100%,0 100%);padding:8px 24px 10px;border:0;background:color-mix(in srgb,var(--accent) 16%,var(--solid));box-shadow:none}
+.theme :global(.ind){border-radius:0!important}
+.theme :global(.ibtn){border-color:color-mix(in srgb,var(--accent) 50%,transparent);color:var(--accent)}
+.theme :global(.kick){color:var(--accent)}
+.theme :global(.hud){display:grid;gap:22px;padding:clamp(24px,5vw,64px) 0}
+.theme :global(.boot){list-style:none;margin:0;padding:0;font-size:.72rem;letter-spacing:.14em;color:var(--muted);display:grid;gap:4px}
+.theme :global(.boot) b{color:var(--accent)}
+.theme :global(.hud-frame){position:relative;padding:clamp(22px,4vw,56px);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);background:color-mix(in srgb,var(--accent) 5%,transparent);clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,28px 100%,0 calc(100% - 28px));display:grid;gap:18px}
+.theme :global(.hero-name){font-size:clamp(2.2rem,9vw,7.2rem);line-height:1;text-shadow:0 0 30px color-mix(in srgb,var(--accent) 60%,transparent)}
+.theme :global(.page-title){font-size:clamp(2rem,8vw,6rem);line-height:1;text-shadow:0 0 30px color-mix(in srgb,var(--accent) 50%,transparent)}
+.theme :global(.hero-role){font-family:var(--body);font-size:clamp(1.05rem,2vw,1.4rem);letter-spacing:.02em}
+.theme :global(.sec-title){font-size:clamp(1.4rem,4vw,2.8rem);line-height:1.1}
+.theme :global(.sec-title)::before{content:"// ";color:var(--accent)}
+.theme :global(.block-h){font-size:clamp(1.2rem,2.6vw,1.8rem)}
+.theme :global(.card) :is(h3,h4),.theme :global(.rows) h4{font-size:1rem;letter-spacing:.06em}
+.theme :global(.tl-item) h3{font-size:clamp(1.3rem,3.4vw,2.2rem)}
+.theme :global(.readouts){list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.theme :global(.readouts) li{display:grid;gap:8px;padding:18px;border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--card)}
+.theme :global(.readouts) :global(.stat-v){color:var(--accent);font-size:clamp(1.7rem,4vw,2.8rem)}
+.theme :global(.readouts) :global(.stat-l){text-transform:uppercase;letter-spacing:.14em;font-size:.66rem}
+.theme :global(.segs){display:block;height:8px;background:repeating-linear-gradient(90deg,var(--accent) 0 10px,transparent 10px 14px);opacity:.8;transform-origin:left}
+.theme :global(.on) :global(.segs){animation:grow-x 1.8s var(--e) backwards .5s}
+.theme :global(.missions){display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
+.theme :global(.mis){display:grid;gap:12px;align-content:start;padding:20px;text-decoration:none;border:1px solid var(--line);background:var(--card);clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);transition:border-color .5s,background-color .5s}
+.theme :global(.mis):hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.theme :global(.mis-h){display:flex;justify-content:space-between;font-size:.68rem;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.theme :global(.mis-h) b{display:flex;gap:8px;align-items:center;color:var(--accent);font-weight:600}
+.theme :global(.mis-h) i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:blink 1.8s steps(2) infinite}
+.theme :global(.mis) h3{margin:0;font-family:var(--display);font-size:1.2rem;letter-spacing:.05em;text-transform:uppercase}
+.theme :global(.mis) p{margin:0;color:var(--muted);font-size:.9rem}
+.theme :global(.mis-bar){height:3px;background:var(--line)}
+.theme :global(.mis-bar) i{display:block;height:100%;background:var(--accent);transform-origin:left}
+.theme :global(.on) :global(.mis-bar) i{animation:grow-x 2s var(--e) backwards .4s}
+.theme :global(.subs){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.theme :global(.sub){padding:18px;border:1px dashed var(--line)}
+.theme :global(.sub) h3{margin:0 0 8px;font-family:var(--display);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.theme :global(.sub) p{margin:0;color:var(--muted)}
+.theme :global(.btn){clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);border-color:var(--accent);color:var(--accent);text-transform:uppercase;letter-spacing:.14em;font-size:.7rem;padding:0 32px}
+.theme :global(.btn):global(.primary){background:var(--accent);color:var(--on)}
+.theme :global(.btn):global(.primary)::before{background:var(--fg)}
+.theme :global(.btn):global(.primary):hover{color:var(--bg)}
+.theme :global(.band) h2{font-size:clamp(1.7rem,6vw,4.6rem);line-height:1.08}
+.theme :global(.wordmark){font-size:clamp(1.4rem,6vw,5rem)}
+.theme :global(.tr){transform:none;background:none;color:var(--accent)}
+.theme :global(.tr-label){position:relative;z-index:1;font-size:clamp(1.1rem,4vw,2.4rem)}
+
+.theme :global(.one-sec) :global(.page-title){font-size:clamp(1.8rem,5vw,3.6rem)}
+
+.theme :global(.tr) :global(.door){display:block}

@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),monospace;--body:var(--f-body),monospace;--mono:var(--f-body),monospace;--hw:400;--ht:0em;--tt:uppercase;--r:0px;--rb:0px;--rvn:rv-step;--rvd:.5s;--chn:ch-step;--chd:.4s;--chs:140ms}
+/* Midnight */
+.theme[data-palette="0"]{--bg:#0b0b1e;--fg:#ffffff;--muted:#9a9ac8;--accent:#ffd400;--accent2:#ff3d7f;--line:color-mix(in srgb,#ffffff 18%,transparent);--card:#15153a;--solid:#15153a;--on:#0b0b1e;--ibg:#ffffff;--ifg:#0b0b1e;color-scheme:dark}
+/* Handheld */
+.theme[data-palette="1"]{--bg:#c4cfa1;--fg:#1f2d1a;--muted:#495a3c;--accent:#2f4a2b;--accent2:#8b3a3a;--line:color-mix(in srgb,#1f2d1a 18%,transparent);--card:#d6dfb8;--solid:#d6dfb8;--on:#e6eed0;--ibg:#1f2d1a;--ifg:#c4cfa1;color-scheme:light}
+/* Neon */
+.theme[data-palette="2"]{--bg:#12001f;--fg:#f6e9ff;--muted:#a98fc0;--accent:#00f0ff;--accent2:#ff2bd6;--line:color-mix(in srgb,#f6e9ff 18%,transparent);--card:#1e0733;--solid:#1e0733;--on:#12001f;--ibg:#f6e9ff;--ifg:#12001f;color-scheme:dark}

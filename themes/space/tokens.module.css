@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),sans-serif;--body:var(--f-display),sans-serif;--hw:200;--ht:.06em;--tt:uppercase;--r:20px;--rb:999px;--rvn:rv-scale;--rvd:1.3s;--chn:ch-soft;--chd:1.6s}
+/* Deep */
+.theme[data-palette="0"]{--bg:#05060f;--fg:#eef0ff;--muted:#8c90b3;--accent:#7c9cff;--accent2:#ff8fd0;--line:color-mix(in srgb,#eef0ff 18%,transparent);--card:#0e1022;--solid:#0e1022;--on:#05102a;--ibg:#eef0ff;--ifg:#05060f;color-scheme:dark}
+/* Mars */
+.theme[data-palette="1"]{--bg:#140806;--fg:#ffeee6;--muted:#b3948a;--accent:#ff6a3d;--accent2:#ffd27a;--line:color-mix(in srgb,#ffeee6 18%,transparent);--card:#22110d;--solid:#22110d;--on:#200a02;--ibg:#ffeee6;--ifg:#140806;color-scheme:dark}
+/* Nebula */
+.theme[data-palette="2"]{--bg:#0a0714;--fg:#f1eaff;--muted:#9c92b8;--accent:#c38bff;--accent2:#4de3c1;--line:color-mix(in srgb,#f1eaff 18%,transparent);--card:#17102a;--solid:#17102a;--on:#150a2a;--ibg:#f1eaff;--ifg:#0a0714;color-scheme:dark}

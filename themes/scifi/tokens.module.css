@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),sans-serif;--body:var(--f-body),sans-serif;--mono:var(--f-body),monospace;--hw:700;--ht:.02em;--tt:uppercase;--r:0px;--rb:0px;--rvn:rv-hud;--rvd:.9s}
+/* Cyan HUD */
+.theme[data-palette="0"]{--bg:#050a12;--fg:#d7f3ff;--muted:#7f9db0;--accent:#29e0ff;--accent2:#ff9d2e;--line:rgba(215,243,255,.16);--card:rgba(41,224,255,.05);--solid:#0a1420;--on:#02161c;--ibg:#d7f3ff;--ifg:#050a12;color-scheme:dark}
+/* Red alert */
+.theme[data-palette="1"]{--bg:#0d0707;--fg:#ffe6e0;--muted:#b08f88;--accent:#ff4b3a;--accent2:#ffd166;--line:rgba(255,230,224,.16);--card:rgba(255,75,58,.06);--solid:#1a0d0c;--on:#1c0502;--ibg:#ffe6e0;--ifg:#0d0707;color-scheme:dark}
+/* Violet */
+.theme[data-palette="2"]{--bg:#0a0714;--fg:#ece6ff;--muted:#9b93b8;--accent:#b18cff;--accent2:#3df0c0;--line:rgba(236,230,255,.16);--card:rgba(177,140,255,.06);--solid:#140f26;--on:#120a2a;--ibg:#ece6ff;--ifg:#0a0714;color-scheme:dark}

@@ -1,0 +1,35 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+@keyframes gridmove{to{background-position:0 40px,0 0}}
+@keyframes spin2{to{transform:rotate(360deg)}}
+.theme :global(.wd){overflow:visible}
+.theme :global(.sw-hero){position:relative;display:grid;gap:18px;justify-items:center;text-align:center;margin-inline:calc(-1 * var(--pad));padding:clamp(60px,12vw,150px) var(--pad) clamp(130px,22vw,260px);overflow:hidden}
+.theme :global(.sw-sun){position:absolute;left:50%;top:6%;width:min(70vw,460px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:linear-gradient(#ffd24d,var(--accent) 60%,#7a2cff);-webkit-mask:linear-gradient(#000 55%,transparent 55% 58%,#000 58% 66%,transparent 66% 70%,#000 70% 77%,transparent 77% 82%,#000 82% 88%,transparent 88% 94%,#000 94%);mask:linear-gradient(#000 55%,transparent 55% 58%,#000 58% 66%,transparent 66% 70%,#000 70% 77%,transparent 77% 82%,#000 82% 88%,transparent 88% 94%,#000 94%);z-index:-1;opacity:.9}
+.theme :global(.sw-grid){position:absolute;left:-50%;right:-50%;bottom:0;height:42%;z-index:-1;background:linear-gradient(var(--accent2) 2px,transparent 2px) 0 0/100% 40px,linear-gradient(90deg,var(--accent2) 2px,transparent 2px) 0 0/60px 100%;transform:perspective(300px) rotateX(62deg);transform-origin:bottom;opacity:.7;animation:gridmove 1.2s linear infinite}
+.theme :global(.hero-name){font-size:clamp(2.4rem,10vw,8rem);line-height:1.05}
+.theme :global(.hero-name) :global(.ch){background:linear-gradient(180deg,#fff 10%,var(--accent2) 48%,#1b0b44 52%,var(--accent) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.theme :global(.sw-hero) :global(.cta){justify-content:center}
+.theme :global(.sec-title){font-size:clamp(1.4rem,4.4vw,3.2rem);color:var(--accent2);text-shadow:0 0 20px var(--accent2)}
+.theme :global(.tapes){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:24px}
+.theme :global(.tape){display:grid;gap:12px;padding:16px;border-radius:14px;background:linear-gradient(160deg,#2a2a35,#16161d);color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.18);box-shadow:0 20px 40px -24px #000;transition:transform .8s var(--e)}
+.theme :global(.tape):hover{transform:translateY(-8px) rotate(-1deg)}
+.theme :global(.tape-l){background:linear-gradient(90deg,var(--accent),var(--accent2));color:#12052b;padding:12px 14px;border-radius:6px;display:grid;gap:2px}
+.theme :global(.tape-l) b{font-family:var(--display);font-weight:400;font-size:1rem;text-transform:uppercase}
+.theme :global(.tape-l) span{font-size:.8rem}
+.theme :global(.tape-w){display:flex;justify-content:space-around;background:#0a0a0f;border-radius:999px;padding:10px 24px}
+.theme :global(.tape-w) i{display:block;width:34px;height:34px;border-radius:50%;border:5px dashed #ddd}
+.theme :global(.tape):hover :global(.tape-w) i{animation:spin2 1.5s linear infinite}
+.theme :global(.tape) small{font-family:var(--mono);font-size:.66rem;opacity:.7}
+.theme :global(.tr){background:linear-gradient(var(--accent),#7a2cff);color:#fff}
+.theme :global(.sw-sun){top:auto;bottom:16%;width:min(46vw,360px)}
+.theme :global(.sw-hero) :global(.hero-name){filter:drop-shadow(0 4px 18px rgba(0,0,0,.6))}
+.theme :global(.hero-name) :global(.ch){background:linear-gradient(180deg,#fff 20%,var(--accent2) 60%,var(--accent) 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.theme :global(.sw-hero){padding-bottom:clamp(230px,30vw,380px)}
+.theme :global(.sw-sun){bottom:3%;width:min(40vw,300px)}
+.theme :global(.sw-hero) :global(.rot){color:var(--accent2);text-shadow:0 0 14px color-mix(in srgb,var(--accent2) 60%,transparent)}
+@media (max-width:760px){
+  .theme :global(.sw-hero){padding-bottom:230px}
+  .theme :global(.sw-sun){width:200px}
+}
+.theme :global(.sw-hero){padding-top:clamp(28px,4vw,56px);padding-bottom:clamp(230px,26vw,320px)}
+.theme :global(.sw-hero) :global(.hero-name){font-size:clamp(2.4rem,7vw,6rem)}
+.theme :global(.sw-sun){width:min(36vw,280px)}

@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),serif;--body:var(--f-display),serif;--hw:500;--ht:.02em;--r:0px;--rb:0px;--rvn:rv-soft;--rvd:2s;--chn:ch-soft;--chd:2.2s;--chs:160ms;--max:1100px}
+/* Washi */
+.theme[data-palette="0"]{--bg:#f4f1ea;--fg:#1a1a1a;--muted:#716e66;--accent:#c0392b;--accent2:#1a1a1a;--line:color-mix(in srgb,#1a1a1a 18%,transparent);--card:#fbf9f4;--solid:#fbf9f4;--on:#ffffff;--ibg:#1a1a1a;--ifg:#f4f1ea;color-scheme:light}
+/* Sumi */
+.theme[data-palette="1"]{--bg:#141414;--fg:#efece4;--muted:#96928a;--accent:#d9534a;--accent2:#efece4;--line:color-mix(in srgb,#efece4 18%,transparent);--card:#1c1c1c;--solid:#1c1c1c;--on:#ffffff;--ibg:#efece4;--ifg:#141414;color-scheme:dark}
+/* Indigo */
+.theme[data-palette="2"]{--bg:#e9edf2;--fg:#14213d;--muted:#5c6b85;--accent:#b83b3b;--accent2:#14213d;--line:color-mix(in srgb,#14213d 18%,transparent);--card:#f5f7fa;--solid:#f5f7fa;--on:#ffffff;--ibg:#14213d;--ifg:#e9edf2;color-scheme:light}

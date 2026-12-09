@@ -1,0 +1,46 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+.theme :global(.wd){overflow:visible}
+.theme :global(.deco){display:block}
+.theme{font-size:21px;line-height:1.3}
+.theme :global(.hero-name){font-size:clamp(1.6rem,6.6vw,4.6rem);line-height:1.25;color:var(--accent);text-shadow:4px 4px 0 var(--accent2)}
+.theme :global(.page-title){font-size:clamp(1.4rem,5.6vw,3.6rem);line-height:1.3;text-shadow:4px 4px 0 var(--accent2)}
+.theme :global(.sec-title),.theme :global(.block-h),.theme :global(.band) h2,.theme :global(.xhead) h2{font-size:clamp(1rem,3.4vw,2rem);line-height:1.5}
+.theme :global(.card) h3,.theme :global(.rows) h3,.theme :global(.tl-item) h2,.theme :global(.cap) h3,.theme :global(.bigl) h3,.theme :global(.contact-list) a,.theme :global(.cbig) a,.theme :global(.pager) span{font-size:.8rem;line-height:1.6}
+.theme :global(.kick),.theme :global(.num),.theme :global(.tags) li,.theme :global(.tl-period){font-size:1rem;letter-spacing:.04em}
+.theme :global(.brand){font-size:.6rem}
+.theme :global(.links) a{font-family:var(--display);font-size:.58rem}
+.theme :global(.links) a em,.theme :global(.ind){display:none}
+.theme :global(.links) a[aria-current]{color:var(--accent)}
+.theme :global(.links) a[aria-current]::before{content:"\25B6";animation:blink 1s steps(1) infinite}
+.theme :global(.btn){font-family:var(--display);font-size:.6rem;border-width:3px;box-shadow:4px 4px 0 var(--fg)}
+.theme :global(.wordmark){font-size:clamp(.9rem,4.6vw,3rem)}
+.theme :global(.mock){transform:none}
+.theme :global(.ac-start){display:grid;gap:28px;justify-items:center;text-align:center;padding:clamp(40px,8vw,100px) 0}
+.theme :global(.ac-score){display:flex;justify-content:space-between;gap:12px;width:100%;margin:0;font-family:var(--display);font-size:.56rem;color:var(--accent2)}
+.theme :global(.ac-press){font-family:var(--display);font-size:.8rem;text-decoration:none;text-transform:uppercase;animation:blink 1.2s steps(1) infinite}
+.theme :global(.levels){display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:22px}
+.theme :global(.lvl){display:grid;gap:10px;padding:12px;background:var(--card);text-decoration:none;box-shadow:0 0 0 3px var(--fg),6px 6px 0 3px var(--accent2);transition:transform .2s steps(2)}
+.theme :global(.lvl):hover{transform:translate(-4px,-4px)}
+.theme :global(.lvl-n){font-family:var(--display);font-size:.56rem;color:var(--accent)}
+.theme :global(.lvl) h3{margin:0;font-family:var(--display);font-weight:400;font-size:.64rem;line-height:1.6}
+.theme :global(.ac-sheet){display:grid;grid-template-columns:1fr 1.4fr;gap:24px;padding:20px;box-shadow:0 0 0 3px var(--fg)}
+.theme :global(.ac-stats),.theme :global(.ac-inv){list-style:none;margin:0;padding:0;display:grid;gap:12px;align-content:start}
+.theme :global(.ac-stats) li{display:flex;justify-content:space-between;gap:12px;border-bottom:2px dotted var(--line)}
+.theme :global(.ac-stats) b{font-family:var(--display);font-weight:400;font-size:.8rem;color:var(--accent)}
+.theme :global(.ac-inv){grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.theme :global(.ac-inv) li{padding:8px;box-shadow:inset 0 0 0 2px var(--line);text-align:center;font-size:.95rem}
+.theme :global(.tr){background:var(--accent);color:var(--on)}
+.theme :global(.tr-label){font-size:clamp(.9rem,3vw,1.6rem)}
+@media (max-width:760px){
+  .theme :global(.ac-sheet){grid-template-columns:minmax(0,1fr)}
+}
+.theme :global(.ac-start){min-height:calc(100vh - 150px);align-content:center;gap:34px}
+.theme :global(.ac-start) :global(.hero-name){font-size:clamp(2rem,7.4vw,6.2rem);line-height:1.2;text-shadow:6px 6px 0 var(--accent2)}
+.theme :global(.ac-start) :global(.hero-role){font-size:clamp(1.3rem,2.4vw,2rem)}
+.theme :global(.ac-press){font-size:clamp(.8rem,1.4vw,1.1rem);padding:14px 22px;box-shadow:0 0 0 3px var(--accent)}
+.theme :global(.ac-score){font-size:.7rem}
+@media (max-width:760px){
+  .theme :global(.ac-start){min-height:0}
+}
+.theme :global(.one-sec) :global(.page-title){font-size:clamp(1.3rem,4.4vw,2.8rem)}
+.theme :global(.cm-head) h2{font-size:1.2rem;line-height:1.5}

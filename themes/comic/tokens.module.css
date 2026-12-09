@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),cursive;--body:var(--f-body),cursive;--hw:400;--ht:.02em;--tt:uppercase;--r:0px;--rb:0px;--rvn:rv-snap;--rvd:.45s;--chn:ch-tilt;--chd:.6s}
+/* Classic */
+.theme[data-palette="0"]{--bg:#fff8e1;--fg:#141414;--muted:#4a4a4a;--accent:#e02424;--accent2:#1d4ed8;--line:color-mix(in srgb,#141414 18%,transparent);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#141414;--ifg:#fff8e1;color-scheme:light}
+/* Pop */
+.theme[data-palette="1"]{--bg:#ffe14d;--fg:#141414;--muted:#3d3510;--accent:#1d4ed8;--accent2:#e02424;--line:color-mix(in srgb,#141414 18%,transparent);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#141414;--ifg:#ffe14d;color-scheme:light}
+/* Noir */
+.theme[data-palette="2"]{--bg:#161616;--fg:#f5f5f5;--muted:#a3a3a3;--accent:#ffd400;--accent2:#e02424;--line:color-mix(in srgb,#f5f5f5 18%,transparent);--card:#222222;--solid:#222222;--on:#161616;--ibg:#f5f5f5;--ifg:#161616;color-scheme:dark}

@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),serif;--body:var(--f-body),sans-serif;--hw:400;--ht:-.01em;--r:6px;--rb:999px;--rvn:rv-soft;--rvd:1.2s}
+/* Cream */
+.theme[data-palette="0"]{--bg:#efe6d6;--fg:#1b1612;--muted:#6c6055;--accent:#c8441b;--accent2:#1f5d57;--line:color-mix(in srgb,#1b1612 18%,transparent);--card:#f7f1e4;--solid:#f7f1e4;--on:#ffffff;--ibg:#1b1612;--ifg:#efe6d6;color-scheme:light}
+/* Blue note */
+.theme[data-palette="1"]{--bg:#0f1b2d;--fg:#eef2f7;--muted:#8d9bb0;--accent:#f2b33d;--accent2:#e2573b;--line:color-mix(in srgb,#eef2f7 18%,transparent);--card:#172640;--solid:#172640;--on:#1a1203;--ibg:#eef2f7;--ifg:#0f1b2d;color-scheme:dark}
+/* Mono */
+.theme[data-palette="2"]{--bg:#111111;--fg:#f2f2f2;--muted:#9a9a9a;--accent:#f2f2f2;--accent2:#e2573b;--line:color-mix(in srgb,#f2f2f2 18%,transparent);--card:#1b1b1b;--solid:#1b1b1b;--on:#111111;--ibg:#f2f2f2;--ifg:#111111;color-scheme:dark}

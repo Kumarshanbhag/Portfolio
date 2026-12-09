@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),sans-serif;--body:var(--f-display),sans-serif;--hw:700;--ht:-.03em;--r:0px;--rb:0px;--rvn:rv-unfold;--rvd:1.1s}
+/* Blush */
+.theme[data-palette="0"]{--bg:#f7ece8;--fg:#2b2420;--muted:#796962;--accent:#e2674a;--accent2:#3f7f86;--line:color-mix(in srgb,#2b2420 18%,transparent);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#2b2420;--ifg:#f7ece8;color-scheme:light}
+/* Sky */
+.theme[data-palette="1"]{--bg:#e8f1f7;--fg:#1c2a36;--muted:#5c6f82;--accent:#2f6fd0;--accent2:#e2674a;--line:color-mix(in srgb,#1c2a36 18%,transparent);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#1c2a36;--ifg:#e8f1f7;color-scheme:light}
+/* Matcha */
+.theme[data-palette="2"]{--bg:#edf2e4;--fg:#232b1c;--muted:#67715a;--accent:#5c8a2f;--accent2:#c2571a;--line:color-mix(in srgb,#232b1c 18%,transparent);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#232b1c;--ifg:#edf2e4;color-scheme:light}

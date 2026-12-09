@@ -1,0 +1,32 @@
+/* Ported from the prototype: this theme's overrides of shared parts and its own home/project-list blocks. */
+@keyframes spin2{to{transform:rotate(360deg)}}
+.theme :global(.vn-hero){position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;padding:clamp(32px,6vw,80px) 0}
+.theme :global(.vn-sleeve){position:relative;z-index:2;aspect-ratio:1;background:var(--accent);color:var(--on);--muted:var(--on);padding:clamp(20px,4vw,48px);display:grid;align-content:space-between;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);border-radius:4px;min-width:0}
+.theme :global(.vn-sleeve) :global(.kick),.theme :global(.vn-sleeve) :global(.rot){color:var(--on)}
+.theme :global(.vn-sleeve) :global(.rot){text-decoration:underline}
+.theme :global(.hero-name){font-size:clamp(2.4rem,7.4vw,6.2rem);line-height:.98}
+.theme :global(.vn-disc){aspect-ratio:1;margin-left:-45%;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 40deg,rgba(255,255,255,.14) 55deg,transparent 70deg 220deg,rgba(255,255,255,.1) 235deg,transparent 250deg),repeating-radial-gradient(circle,#111 0 2px,#1e1e1e 2px 4px);display:grid;place-items:center;animation:spin2 7s linear infinite;box-shadow:0 20px 50px -20px #000}
+.theme :global(.vn-disc) i{width:34%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#111 0 6%,var(--accent2) 7%)}
+.theme :global(.tracks){display:grid;border-top:1px solid var(--fg)}
+.theme :global(.trk){display:grid;grid-template-columns:48px minmax(0,1.4fr) minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .7s var(--e),color .4s}
+.theme :global(.trk):hover{padding-left:14px;color:var(--accent)}
+.theme :global(.trk) h3{margin:0;font-family:var(--display);font-size:clamp(1.3rem,3vw,2.2rem);font-weight:400;line-height:1.1}
+.theme :global(.tr-k){color:var(--muted);font-size:.9rem}
+.theme :global(.tr-t){font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.theme :global(.vn-st){grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-top:20px}
+.theme :global(.tr){transform:none;opacity:0;background:var(--bg)}
+@media (max-width:760px){
+  .theme :global(.vn-hero){grid-template-columns:minmax(0,1fr)}
+  .theme :global(.vn-disc){margin:-42% auto 0;width:82%}
+  .theme :global(.trk){grid-template-columns:40px minmax(0,1fr)}
+  .theme :global(.tr-k){grid-column:2}
+  .theme :global(.tr-t){display:none}
+}
+.theme :global(.vn-hero){min-height:0;padding:clamp(24px,4vw,56px) 0 clamp(40px,6vw,80px)}
+.theme :global(.vn-sleeve){aspect-ratio:auto;height:min(62vh,540px);max-width:540px}
+.theme :global(.vn-disc){width:auto;height:min(58vh,500px);aspect-ratio:1;margin-left:-34%;justify-self:start}
+.theme :global(.hero-name){font-size:clamp(2.2rem,5.4vw,4.8rem)}
+@media (max-width:760px){
+  .theme :global(.vn-sleeve){height:auto;aspect-ratio:1;max-width:none}
+  .theme :global(.vn-disc){height:auto;width:82%;margin:-42% auto 0;justify-self:center}
+}

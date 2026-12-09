@@ -1,0 +1,94 @@
+{
+  "services": [
+    {
+      "title": "Product UI engineering",
+      "text": "Complex journeys like quotes, checkout and onboarding, built in React, TypeScript and Next.js for hundreds of thousands of users."
+    },
+    {
+      "title": "Micro-frontends and monorepos",
+      "text": "Splitting large apps into independently deployed micro-frontends in a pnpm monorepo, moving legacy pages over with no downtime."
+    },
+    {
+      "title": "Web performance",
+      "text": "Core Web Vitals work: lighter images, preloaded fonts, deferred CSS and fixes for layout shift."
+    },
+    {
+      "title": "Integrations and security",
+      "text": "Payment, KYC and net-banking integrations with encrypted data exchange, plus dependency and container scanning."
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "SCSS",
+        "Java",
+        "Python"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React.js",
+        "Next.js",
+        "Redux",
+        "Redux Toolkit",
+        "AngularJS",
+        "React Native (Expo)",
+        "Material UI",
+        "Ant Design",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "group": "Architecture",
+      "items": [
+        "Micro-frontends",
+        "Monorepo (pnpm)",
+        "Component libraries",
+        "REST APIs",
+        "SSR",
+        "Responsive design",
+        "i18n and RTL"
+      ]
+    },
+    {
+      "group": "Performance and quality",
+      "items": [
+        "Core Web Vitals",
+        "Lazy loading",
+        "Image optimization",
+        "Jest",
+        "Vitest",
+        "Playwright"
+      ]
+    },
+    {
+      "group": "DevOps and security",
+      "items": [
+        "Git",
+        "GitHub Actions",
+        "Docker",
+        "Kubernetes",
+        "Trivy",
+        "SCA",
+        "AES encryption"
+      ]
+    },
+    {
+      "group": "Analytics and tools",
+      "items": [
+        "Mixpanel",
+        "A/B testing",
+        "Firebase",
+        "Webpack",
+        "Node.js",
+        "PostgreSQL"
+      ]
+    }
+  ]
+}

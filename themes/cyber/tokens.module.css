@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),sans-serif;--body:var(--f-body),sans-serif;--hw:400;--ht:0em;--r:4px;--rb:4px;--rvn:rv-glitch;--rvd:.6s;--chn:ch-soft;--chd:.8s}
+/* Magenta */
+.theme[data-palette="0"]{--bg:#07060d;--fg:#f2f0ff;--muted:#8f8aa8;--accent:#ff2bd6;--accent2:#00f0ff;--line:color-mix(in srgb,#f2f0ff 18%,transparent);--card:#110f1d;--solid:#110f1d;--on:#12000f;--ibg:#f2f0ff;--ifg:#07060d;color-scheme:dark}
+/* Acid */
+.theme[data-palette="1"]{--bg:#050807;--fg:#eafff4;--muted:#84a394;--accent:#c6ff3d;--accent2:#ff3d6e;--line:color-mix(in srgb,#eafff4 18%,transparent);--card:#0d1410;--solid:#0d1410;--on:#0c1400;--ibg:#eafff4;--ifg:#050807;color-scheme:dark}
+/* Amber rain */
+.theme[data-palette="2"]{--bg:#0a0806;--fg:#fff3e0;--muted:#a8998a;--accent:#ffab2e;--accent2:#33e0ff;--line:color-mix(in srgb,#fff3e0 18%,transparent);--card:#15110c;--solid:#15110c;--on:#1a0f00;--ibg:#fff3e0;--ifg:#0a0806;color-scheme:dark}

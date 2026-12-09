@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),"Helvetica Neue",Arial,sans-serif;--body:var(--f-body),system-ui,sans-serif;--hw:900;--ht:-.05em;--tt:uppercase}
+/* Paper */
+.theme[data-palette="0"]{--bg:#f4f2ee;--fg:#0f0f0f;--muted:#66635d;--accent:#ff4d1c;--accent2:#0f0f0f;--line:rgba(15,15,15,.16);--card:#ffffff;--solid:#ffffff;--on:#ffffff;--ibg:#0f0f0f;--ifg:#f4f2ee;color-scheme:light}
+/* Ink */
+.theme[data-palette="1"]{--bg:#0c0c0c;--fg:#f2efe9;--muted:#8f8b83;--accent:#ff5a1f;--accent2:#f2efe9;--line:rgba(242,239,233,.16);--card:#151515;--solid:#131313;--on:#0c0c0c;--ibg:#f2efe9;--ifg:#0c0c0c;color-scheme:dark}
+/* Navy */
+.theme[data-palette="2"]{--bg:#0b1230;--fg:#eef0fa;--muted:#8e96b8;--accent:#ffd84d;--accent2:#eef0fa;--line:rgba(238,240,250,.16);--card:#111a40;--solid:#0f173a;--on:#0b1230;--ibg:#eef0fa;--ifg:#0b1230;color-scheme:dark}

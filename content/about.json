@@ -1,0 +1,44 @@
+{
+  "story": [
+    "I'm Kumar Shanbhag, a frontend engineer in Mumbai. For the past six years I've been at Turtlemint, building InsurTech web apps in React, TypeScript and Next.js.",
+    "I've delivered 90+ features for MintPro, the web app 600K+ insurance agents across India use to sign up, sell policies and manage their customers. On the Life Insurance platform I'm the main frontend engineer, and I moved it to micro-frontends so each product team can build and deploy on its own.",
+    "I also build the parts that have to be right: payment, KYC and net-banking integrations for bank and insurer clients, encrypted customer data, and pages that stay fast on mobile networks."
+  ],
+  "facts": [
+    {
+      "value": "6+ years",
+      "label": "At Turtlemint"
+    },
+    {
+      "value": "Mumbai",
+      "label": "Based in"
+    },
+    {
+      "value": "InsureTech",
+      "label": "Industry"
+    },
+    {
+      "value": "MCA",
+      "label": "Education"
+    }
+  ],
+  "principles": [
+    {
+      "title": "Measure performance",
+      "text": "Core Web Vitals, image sizes and layout shift are numbers to improve, like cutting landing-page images from 290 KB to 70 KB."
+    },
+    {
+      "title": "Build it once",
+      "text": "One plan comparison component now serves three insurance products, instead of three separate versions."
+    },
+    {
+      "title": "Let teams ship on their own",
+      "text": "Micro-frontends in a shared monorepo let each product team build and deploy without waiting on the others."
+    },
+    {
+      "title": "Treat security as part of the feature",
+      "text": "Encrypted customer data, container scanning and zero known dependency vulnerabilities are part of done."
+    }
+  ],
+  "interests": []
+}

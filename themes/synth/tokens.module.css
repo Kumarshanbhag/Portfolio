@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),sans-serif;--body:var(--f-body),sans-serif;--hw:400;--ht:.02em;--tt:uppercase;--r:10px;--rb:999px;--rvn:rv-up;--rvd:1s;--chn:ch-soft}
+/* Sunset */
+.theme[data-palette="0"]{--bg:#12052b;--fg:#fff0fb;--muted:#b39ac8;--accent:#ff4fa3;--accent2:#33e1ff;--line:color-mix(in srgb,#fff0fb 18%,transparent);--card:#1e0b44;--solid:#1e0b44;--on:#1a0320;--ibg:#fff0fb;--ifg:#12052b;color-scheme:dark}
+/* Miami */
+.theme[data-palette="1"]{--bg:#06202b;--fg:#eafcff;--muted:#8fb5bf;--accent:#ff7ac3;--accent2:#5ff3e0;--line:color-mix(in srgb,#eafcff 18%,transparent);--card:#0b303f;--solid:#0b303f;--on:#2a0619;--ibg:#eafcff;--ifg:#06202b;color-scheme:dark}
+/* Dusk */
+.theme[data-palette="2"]{--bg:#1b0b12;--fg:#fff1e6;--muted:#c0a08f;--accent:#ff8a3d;--accent2:#ff4fa3;--line:color-mix(in srgb,#fff1e6 18%,transparent);--card:#2d121d;--solid:#2d121d;--on:#241003;--ibg:#fff1e6;--ifg:#1b0b12;color-scheme:dark}

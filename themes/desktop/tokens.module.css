@@ -1,0 +1,8 @@
+/* Colour palettes (picked by data-palette) and this theme's type, shape and motion tokens. */
+.theme{--display:var(--f-display),monospace;--body:var(--f-body),sans-serif;--hw:400;--ht:0em;--r:0px;--rb:0px;--rvn:rv-win;--rvd:.35s;--chn:ch-step;--chd:.3s}
+/* Teal */
+.theme[data-palette="0"]{--bg:#058383;--fg:#000000;--muted:#020202;--accent:#000080;--accent2:#1084d0;--line:color-mix(in srgb,#000000 18%,transparent);--card:#c0c0c0;--solid:#c0c0c0;--on:#ffffff;--ibg:#000000;--ifg:#058383;color-scheme:light}
+/* Lavender */
+.theme[data-palette="1"]{--bg:#7b6fb5;--fg:#000000;--muted:#0a0a0a;--accent:#4b2e83;--accent2:#9a8fd0;--line:color-mix(in srgb,#000000 18%,transparent);--card:#d4d0c8;--solid:#d4d0c8;--on:#ffffff;--ibg:#000000;--ifg:#7b6fb5;color-scheme:light}
+/* Dark */
+.theme[data-palette="2"]{--bg:#1e1e2e;--fg:#e6e6e6;--muted:#a0a0a0;--accent:#89b4fa;--accent2:#f38ba8;--line:color-mix(in srgb,#e6e6e6 18%,transparent);--card:#313244;--solid:#313244;--on:#11111b;--ibg:#e6e6e6;--ifg:#1e1e2e;color-scheme:dark}
