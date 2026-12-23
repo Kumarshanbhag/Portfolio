@@ -181,12 +181,12 @@ Flow: validate → honeypot → Turnstile → rate limit (3 per IP per 10 min) �
 - Escape every user value in email templates. Never render user input as HTML.
 - No tracking scripts and no cookies beyond what Turnstile needs.
 
-Environment variables: `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL`, `TURNSTILE_SECRET_KEY`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `NEXT_PUBLIC_SITE_URL`; `DATABASE_URL` in phase 4 only.
+Environment variables: `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL`, `TURNSTILE_SECRET_KEY`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`; `DATABASE_URL` in phase 4 only. The site's own address is the `SITE_URL` constant in `lib/content.ts`, not an environment variable.
 
 ## Content and writing
 
 - Content changes go only in `content/`. Never hard-code profile text in components.
-- **Content comes from Kumar's résumé** (2026-12-07): profile, story, skills, experience and the nine projects. Do not invent metrics, clients, dates, links or results beyond what he provides; project `year` and `link` stay empty until he gives them. Projects show only real screenshots (`image` + `frame` in the front matter, taken from each project's own artifacts); a project without one shows no picture, never a drawn placeholder.
+- **Content comes from Kumar's résumé** (2026-12-07): profile, story, skills, experience and the projects (Saplo added at his request on 2026-12-17, from its own repo and live site). Do not invent metrics, clients, dates, links or results beyond what he provides; project `year` and `link` stay empty until he gives them. Projects show only real screenshots (`image` + `frame` in the front matter, taken from each project's own artifacts); a project without one shows no picture, never a drawn placeholder.
 - Kumar's public contact links are in `content/profile.json` (email, LinkedIn, GitHub). Never put his phone number on the site.
 - UI copy: short, plain, active voice. Buttons say what happens ("Send message", "View project"). Errors say what went wrong and how to fix it.
 

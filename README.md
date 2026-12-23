@@ -115,7 +115,6 @@ Copy `.env.example` to `.env.local` to try real sending locally. In production, 
 
 | Variable | Used for |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Canonical links and absolute share-image URLs |
 | `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` | Sending email from a domain verified in Resend |
 | `CONTACT_TO_EMAIL` | Where contact-form messages go |
 | `TURNSTILE_SECRET_KEY`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | Cloudflare Turnstile bot check |

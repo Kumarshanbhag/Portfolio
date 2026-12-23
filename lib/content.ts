@@ -55,4 +55,6 @@ export function getContent() {
 
 export type Content = ReturnType<typeof getContent>;
 
-export const siteUrl = () => (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+/** The live site's address, used for canonical links, share images, the sitemap and email links. No trailing slash. */
+export const SITE_URL = "https://kumar-shanbhag-portfolio.vercel.app";
+export const siteUrl = () => SITE_URL;

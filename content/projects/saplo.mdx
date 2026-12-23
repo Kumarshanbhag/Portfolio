@@ -1,0 +1,21 @@
+---
+title: "Saplo"
+kind: "Offline-first expense tracker for India"
+summary: "A free expense tracker made for India that shows what's safe to spend after rent, EMIs and savings. Every entry is stored encrypted on the phone, and sync is end-to-end encrypted."
+tags: ["React Native", "TypeScript", "Expo", "SQLite", "Supabase"]
+role: ""
+year: ""
+link: "https://saplo.vercel.app"
+image: "/projects/saplo-home.png"
+frame: "phone"
+order: 7
+---
+
+- Offline first: an encrypted SQLite database (SQLCipher with Drizzle ORM) on the phone is the source of truth, so no screen waits for the network
+- End-to-end encrypted sync between devices: keys are derived on the device with scrypt, and the Supabase server sees only anonymous ids
+- Accounts with a username and a single-use recovery code, no email or phone number; PIN and fingerprint unlock
+- Safe to spend per month and per day, budgets with envelope mode, bills and EMIs, goals, debt payoff, net worth and a 30-day cash-flow forecast
+- Bill splitting with a simplified settle-up plan and UPI payment links; shared household accounts for up to 10 people
+- Bank statement import from PDF (including password-protected) or CSV, and receipt scanning with on-device text recognition
+- Reports as PDF, Excel or CSV, in English and Hindi, with eight themes
+- Android app and a web version from the same code, with native Expo modules for key derivation, text recognition and per-theme launch screens
